@@ -4,17 +4,17 @@ Data used in this project have been sourced as follows:
 ## DeepRVAT gene impairment scores
 *Study: "Integration of variant annotations using deep set networks boosts rare variant association testing" (Clarke, B. 2024, Nat. Gen.)*
 
-### Data (`/data/sumstats/deeprvat`)
+**Data (`/data/sumstats/deeprvat`):**
 - Gene-trait association summary statistics accessed here: https://zenodo.org/records/12736824
     - `UKBB_470k_deeprvat_results.csv`
     - Association testing results from DeepRVAT on the 470k UK Biobank WES dataset, covering all tested genes and traits. 
 Tests were performed on the full dataset and on Caucasian individuals ("cohort" column). "Significant" indicates 
 significance after multiple testing correction (FWER < 5%)*
 
-### Handling:
+**Handling:**
 - Summary statistics were split into trait-specific files using `split_deeptvat_sumstats.sh`
 
-### Auxiliary files:
+**Auxiliary files:**
 `deeprvat_phenotypes.txt` (list 34 quantitative and 63 binary traits)\
 `deeprvat_ukbdatafields_continuous.txt` (lists UKB data fields for quantitiative traits)\
 `deeprvat_binary.txt` (list search terms for binary traits)
